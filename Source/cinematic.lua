@@ -1,3 +1,5 @@
+script_name("SAMP Cinematic Camera")
+script_author("github.com/notkarolek")
 function main()
  local state = false
  setCinemaCamera(false)
@@ -7,6 +9,6 @@ function main()
     state = not state
     setCinemaCamera(state)
    end
-  isWidgetDoubleT
+  end
  end
-isWidgetDoubleTidgetDoubleTa
+end
